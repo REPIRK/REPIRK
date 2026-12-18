@@ -1,31 +1,19 @@
 ![Arkadiy Vuta — Game systems, simulation and AI](assets/first-contact.svg)
 
-I build games and developer tools in Germany. I like working on the rules behind what you see on screen, from the reach of a leaking water jet to the moves a board game engine considers.
+I’m Arkadiy, a software developer based in Germany. I build games, Unreal Engine tools and desktop software.
 
-**[Play Quoridor in your browser →](https://REPIRK.github.io/quoridor/)** &nbsp; · &nbsp; [Unreal Engine tools](https://www.fab.com/sellers/ArkForge) &nbsp; · &nbsp; [Games on Steam](https://store.steampowered.com/developer/ArkForge)
+**[Explore my interactive portfolio ↗](https://repirk.github.io/)**
 
-### Selected work
+### Inside the code
 
-**[Watershed](https://www.fab.com/listings/56f20650-84af-4917-a3c4-9d3157a9498b)** &nbsp; · &nbsp; Unreal Engine 5<br>
-Puncture a barrel and the stream falls closer as the water drains. I track the water by the litre, including what lands in the bucket below.
+**Quoridor** &nbsp; · &nbsp; C# / WebAssembly &nbsp; · &nbsp; [Play in your browser ↗](https://repirk.github.io/quoridor/)<br>
+[Board.cs](https://github.com/REPIRK/quoridor/blob/main/src/Quoridor.Core/Board.cs) fits a set of squares on the 9 × 9 board into one 128-bit integer. The engine can check whole groups of squares with bitwise operations.
 
-**[Quoridor](https://github.com/REPIRK/quoridor)** &nbsp; · &nbsp; C# / .NET / WebAssembly<br>
-A board game engine with bitboards, alpha-beta search, a transposition table and exact endgame analysis. It runs on Windows and in the browser.
+**Kelvin** &nbsp; · &nbsp; Rust / Windows<br>
+In [fans.rs](https://github.com/REPIRK/kelvin/blob/main/src/fans.rs), the controller learns how fast a laptop’s fans spin at each temperature. It builds a separate curve for each power mode.
 
-**[Car Wash Crew](https://store.steampowered.com/app/5585990/Car_Wash_Crew/)** &nbsp; · &nbsp; In development<br>
-I’m developing a roadside car wash game where up to four people divide jobs, earn new equipment and build additional wash bays.
+**Modular Mechanics Toolkit** &nbsp; · &nbsp; Unreal Engine 5 / C++<br>
+[The building component](https://github.com/REPIRK/Modular-Mechanics-Toolkit-UE5/blob/main/Private/SandboxBuildingComponent.cpp) finds compatible snap points without a grid. It tracks connections between pieces to check whether a structure still has support.
 
-**[Asya](https://t.me/heyasyabot)** &nbsp; · &nbsp; Python / Azure<br>
-A bilingual Telegram companion. One model call handles the conversation, interprets a photo and decides which details to remember.
-
-### Open source
-
-| Repository | What to look for |
-| --- | --- |
-| [Modular Mechanics Toolkit](https://github.com/REPIRK/Modular-Mechanics-Toolkit-UE5) | Grid-free building, physics interaction, Chaos destruction and save states in UE5 |
-| [Kelvin](https://github.com/REPIRK/kelvin) | Fan, power and keyboard lighting controls for Acer Predator laptops in Rust |
-| [Interior Mapping](https://github.com/REPIRK/UE5-Interior-Mapping) | A single HLSL pass creates the illusion of rooms behind windows |
-| [Sandbox Mechanics](https://github.com/REPIRK/UE5-Sandbox-Mechanics) | Destructible environments in C++ and Blueprint |
-| [Sonar Scan](https://github.com/REPIRK/UE5-Sonar-Scan-System) | A Blueprint system for revealing the environment with a pulse |
-
-[More from ArkForge ↗](https://www.fab.com/sellers/ArkForge)
+**Interior Mapping** &nbsp; · &nbsp; HLSL<br>
+[The window shader](https://github.com/REPIRK/UE5-Interior-Mapping/blob/main/Shaders/ShadersInteriorMapping.hlsl) traces a ray into a virtual room behind a flat window. As the camera moves, the furniture and silhouettes shift at different depths.
